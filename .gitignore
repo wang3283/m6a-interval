@@ -1,0 +1,6 @@
+pileup
+__pycache__/
+*.bam
+*.bai
+result/
+.DS_Store
