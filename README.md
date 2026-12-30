@@ -215,3 +215,7 @@ A single interval in a single sample is therefore only a lead. Conclusions shoul
 | `reference/intervals.tsv` | the 8,006 intervals and their grades |
 
 Intervals and background will be updated as accessions are added, and interval names may change. Keep to one version within a study.
+
+## License
+
+MIT, see `LICENSE`.
